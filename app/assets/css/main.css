@@ -16,3 +16,145 @@
   --color-green-900: #0A5331;
   --color-green-950: #052E16;
 }
+
+/* 动态主题颜色支持 */
+/* 通过 CSS 变量覆盖 primary 颜色 */
+[data-primary-color="blue"] {
+  --color-primary-50: rgb(239 246 255);
+  --color-primary-100: rgb(219 234 254);
+  --color-primary-200: rgb(191 219 254);
+  --color-primary-300: rgb(147 197 253);
+  --color-primary-400: rgb(96 165 250);
+  --color-primary-500: rgb(59 130 246);
+  --color-primary-600: rgb(37 99 235);
+  --color-primary-700: rgb(29 78 216);
+  --color-primary-800: rgb(30 64 175);
+  --color-primary-900: rgb(30 58 138);
+  --color-primary-950: rgb(23 37 84);
+}
+
+[data-primary-color="purple"] {
+  --color-primary-50: rgb(250 245 255);
+  --color-primary-100: rgb(243 232 255);
+  --color-primary-200: rgb(233 213 255);
+  --color-primary-300: rgb(216 180 254);
+  --color-primary-400: rgb(192 132 252);
+  --color-primary-500: rgb(168 85 247);
+  --color-primary-600: rgb(147 51 234);
+  --color-primary-700: rgb(126 34 206);
+  --color-primary-800: rgb(107 33 168);
+  --color-primary-900: rgb(88 28 135);
+  --color-primary-950: rgb(59 7 100);
+}
+
+[data-primary-color="red"] {
+  --color-primary-50: rgb(254 242 242);
+  --color-primary-100: rgb(254 226 226);
+  --color-primary-200: rgb(254 202 202);
+  --color-primary-300: rgb(252 165 165);
+  --color-primary-400: rgb(248 113 113);
+  --color-primary-500: rgb(239 68 68);
+  --color-primary-600: rgb(220 38 38);
+  --color-primary-700: rgb(185 28 28);
+  --color-primary-800: rgb(153 27 27);
+  --color-primary-900: rgb(127 29 29);
+  --color-primary-950: rgb(69 10 10);
+}
+
+[data-primary-color="orange"] {
+  --color-primary-50: rgb(255 247 237);
+  --color-primary-100: rgb(255 237 213);
+  --color-primary-200: rgb(254 215 170);
+  --color-primary-300: rgb(253 186 116);
+  --color-primary-400: rgb(251 146 60);
+  --color-primary-500: rgb(249 115 22);
+  --color-primary-600: rgb(234 88 12);
+  --color-primary-700: rgb(194 65 12);
+  --color-primary-800: rgb(154 52 18);
+  --color-primary-900: rgb(124 45 18);
+  --color-primary-950: rgb(67 20 7);
+}
+
+[data-primary-color="yellow"] {
+  --color-primary-50: rgb(254 252 232);
+  --color-primary-100: rgb(254 249 195);
+  --color-primary-200: rgb(254 240 138);
+  --color-primary-300: rgb(253 224 71);
+  --color-primary-400: rgb(250 204 21);
+  --color-primary-500: rgb(234 179 8);
+  --color-primary-600: rgb(202 138 4);
+  --color-primary-700: rgb(161 98 7);
+  --color-primary-800: rgb(133 77 14);
+  --color-primary-900: rgb(113 63 18);
+  --color-primary-950: rgb(66 32 6);
+}
+
+[data-primary-color="pink"] {
+  --color-primary-50: rgb(253 244 255);
+  --color-primary-100: rgb(250 232 255);
+  --color-primary-200: rgb(245 208 254);
+  --color-primary-300: rgb(240 171 252);
+  --color-primary-400: rgb(232 121 249);
+  --color-primary-500: rgb(217 70 239);
+  --color-primary-600: rgb(192 38 211);
+  --color-primary-700: rgb(162 28 175);
+  --color-primary-800: rgb(134 25 143);
+  --color-primary-900: rgb(112 26 117);
+  --color-primary-950: rgb(74 29 75);
+}
+
+[data-primary-color="indigo"] {
+  --color-primary-50: rgb(238 242 255);
+  --color-primary-100: rgb(224 231 255);
+  --color-primary-200: rgb(199 210 254);
+  --color-primary-300: rgb(165 180 252);
+  --color-primary-400: rgb(129 140 248);
+  --color-primary-500: rgb(99 102 241);
+  --color-primary-600: rgb(79 70 229);
+  --color-primary-700: rgb(67 56 202);
+  --color-primary-800: rgb(55 48 163);
+  --color-primary-900: rgb(49 46 129);
+  --color-primary-950: rgb(30 27 75);
+}
+
+[data-primary-color="cyan"] {
+  --color-primary-50: rgb(236 254 255);
+  --color-primary-100: rgb(207 250 254);
+  --color-primary-200: rgb(165 243 252);
+  --color-primary-300: rgb(103 232 249);
+  --color-primary-400: rgb(34 211 238);
+  --color-primary-500: rgb(6 182 212);
+  --color-primary-600: rgb(8 145 178);
+  --color-primary-700: rgb(14 116 144);
+  --color-primary-800: rgb(21 94 117);
+  --color-primary-900: rgb(22 78 99);
+  --color-primary-950: rgb(8 51 68);
+}
+
+[data-primary-color="teal"] {
+  --color-primary-50: rgb(240 253 250);
+  --color-primary-100: rgb(204 251 241);
+  --color-primary-200: rgb(153 246 228);
+  --color-primary-300: rgb(94 234 212);
+  --color-primary-400: rgb(45 212 191);
+  --color-primary-500: rgb(20 184 166);
+  --color-primary-600: rgb(13 148 136);
+  --color-primary-700: rgb(15 118 110);
+  --color-primary-800: rgb(17 94 89);
+  --color-primary-900: rgb(19 78 74);
+  --color-primary-950: rgb(4 47 46);
+}
+
+[data-primary-color="green"] {
+  --color-primary-50: #EFFDF5;
+  --color-primary-100: #D9FBE8;
+  --color-primary-200: #B3F5D1;
+  --color-primary-300: #75EDAE;
+  --color-primary-400: #00DC82;
+  --color-primary-500: #00C16A;
+  --color-primary-600: #00A155;
+  --color-primary-700: #007F45;
+  --color-primary-800: #016538;
+  --color-primary-900: #0A5331;
+  --color-primary-950: #052E16;
+}

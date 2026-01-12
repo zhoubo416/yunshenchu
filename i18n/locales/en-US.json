@@ -1,0 +1,33 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "users": "User Management",
+    "settings": "Settings",
+    "settingsGeneral": "General Settings",
+    "settingsTheme": "Theme Settings"
+  },
+  "common": {
+    "home": "Home",
+    "settings": "Settings",
+    "theme": "Theme",
+    "layout": "Layout",
+    "tabs": "Tabs",
+    "language": "Language",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "close": "Close",
+    "closeOthers": "Close Others",
+    "closeAll": "Close All"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "auto": "Auto"
+  },
+  "layout": {
+    "sidebar": "Sidebar Layout",
+    "top": "Top Layout",
+    "mix": "Mix Layout"
+  }
+}

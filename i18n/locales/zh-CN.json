@@ -1,0 +1,33 @@
+{
+  "nav": {
+    "dashboard": "仪表盘",
+    "users": "用户管理",
+    "settings": "系统设置",
+    "settingsGeneral": "通用设置",
+    "settingsTheme": "主题设置"
+  },
+  "common": {
+    "home": "首页",
+    "settings": "设置",
+    "theme": "主题",
+    "layout": "布局",
+    "tabs": "多页签",
+    "language": "语言",
+    "save": "保存",
+    "cancel": "取消",
+    "confirm": "确认",
+    "close": "关闭",
+    "closeOthers": "关闭其他",
+    "closeAll": "关闭所有"
+  },
+  "theme": {
+    "light": "浅色",
+    "dark": "深色",
+    "auto": "跟随系统"
+  },
+  "layout": {
+    "sidebar": "侧边栏布局",
+    "top": "顶部布局",
+    "mix": "混合布局"
+  }
+}
